@@ -68,7 +68,7 @@ cp "$scripts_dir/payment.service" /etc/systemd/system/payment.service
 systemctl daemon-reload &>> $logs_file
 systemctl enable payment &>> $logs_file
 systemctl restart payment &>> $logs_file
-validate $? "Starting/Restarting payment"
+validate $? "Starting/Restaring payment"
 
 
 echo "$(timestamp) [INFO] Script completed in $SECONDS seconds"
